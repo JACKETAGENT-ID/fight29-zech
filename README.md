@@ -1,7 +1,8 @@
 # TIDE CLASH — a two-player storm fighting game
 
-[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/JACKETAGENT-ID/fight29-zech/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/JACKETAGENT-ID/fight29-zech/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/JACKETAGENT-ID/fight29-zech/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/JACKETAGENT-ID/fight29-zech/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 Two stormcallers duel on a rain-lashed pier while the sea rages behind them.
 **STORMCALLER** (violet, quick lightning bolt, long jab) faces **TIDEWARDEN**
